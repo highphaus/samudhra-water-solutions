@@ -15,25 +15,53 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const postCanonicalUrl = `https://www.samudhrawatersolutions.in/blog/${post.slug}`;
 
-// Article Schema JSON-LD
+// Article & Breadcrumb Schema JSON-LD
 const articleSchema = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "@id": `${postCanonicalUrl}/#article`,
-  "headline": post.title,
-  "description": post.metaDescription,
-  "image": new URL(post.image, "https://www.samudhrawatersolutions.in").toString(),
-  "datePublished": "2026-08-14",
-  "author": {
-    "@id": "https://www.samudhrawatersolutions.in/#organization"
-  },
-  "publisher": {
-    "@id": "https://www.samudhrawatersolutions.in/#organization"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": postCanonicalUrl
-  }
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${postCanonicalUrl}/#article`,
+      "headline": post.title,
+      "description": post.metaDescription,
+      "image": new URL(post.image, "https://www.samudhrawatersolutions.in").toString(),
+      "datePublished": "2026-08-14",
+      "author": {
+        "@id": "https://www.samudhrawatersolutions.in/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.samudhrawatersolutions.in/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": postCanonicalUrl
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${postCanonicalUrl}/#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.samudhrawatersolutions.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.samudhrawatersolutions.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": post.title,
+          "item": postCanonicalUrl
+        }
+      ]
+    }
+  ]
 };
 
 const otherPosts = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3);

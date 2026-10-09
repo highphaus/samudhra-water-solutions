@@ -9,7 +9,7 @@ import Footer from '../components/Footer.astro';
   title="About Samudhra | Water Treatment Solutions Across Kerala"
   description="Discover Samudhra Water Solutions in Poojappura, Thiruvananthapuram. 15+ years of water engineering experience (Est. 2009), ISO 9001:2015 certification, and customized water solutions across Kerala."
   canonicalUrl="https://www.samudhrawatersolutions.in/about"
-  image="/images/samudhra-water-solutions-storefront-poojappura.png"
+  image="/images/samudhra-water-solutions-storefront-poojappura.webp"
 >
   <Navbar />
 
@@ -89,15 +89,22 @@ import Footer from '../components/Footer.astro';
         </div>
         <div class="md:col-span-6">
           <div class="w-full rounded-2xl overflow-hidden border border-slate-200/60 shadow-lg p-2 bg-white">
-            <img 
-              src="/images/samudhra-water-solutions-storefront-poojappura.png" 
-              alt="Samudhra Water Solutions storefront and showroom in Poojappura, Thiruvananthapuram" 
-              width="1448"
-              height="1086"
-              loading="lazy"
-              decoding="async"
-              class="w-full h-auto rounded-xl hover:scale-105 transition-transform duration-700 ease-out" 
-            />
+            <picture>
+              <source 
+                type="image/webp" 
+                srcset="/images/samudhra-water-solutions-storefront-poojappura-800.webp 800w, /images/samudhra-water-solutions-storefront-poojappura-1000.webp 1000w, /images/samudhra-water-solutions-storefront-poojappura.webp 1448w"
+                sizes="(max-width: 768px) 100vw, 550px"
+              />
+              <img 
+                src="/images/samudhra-water-solutions-storefront-poojappura.webp" 
+                alt="Samudhra Water Solutions office in Poojappura, Thiruvananthapuram, Kerala" 
+                width="1448"
+                height="1086"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-auto rounded-xl hover:scale-105 transition-transform duration-700 ease-out" 
+              />
+            </picture>
           </div>
         </div>
       </div>

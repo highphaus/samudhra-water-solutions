@@ -9,7 +9,7 @@ import Footer from '../components/Footer.astro';
   title="Contact Us | Water Treatment Solutions in Trivandrum & Kerala | Samudhra"
   description="Contact Samudhra Water Solutions in Poojappura, Thiruvananthapuram. Water treatment systems, water purifier servicing, RO installation & water testing across Kerala. Call +91 96458 30994."
   canonicalUrl="https://www.samudhrawatersolutions.in/contact"
-  image="/images/samudhra-water-solutions-storefront-poojappura.png"
+  image="/images/samudhra-water-solutions-storefront-poojappura.webp"
 >
   <Navbar />
 
@@ -31,14 +31,22 @@ import Footer from '../components/Footer.astro';
         </div>
         <div class="lg:col-span-5">
           <div class="w-full rounded-2xl overflow-hidden border border-slate-200/60 shadow-lg bg-white p-2">
-            <img 
-              src="/images/samudhra-water-solutions-storefront-poojappura.png" 
-              alt="Samudhra Water Solutions storefront and showroom in Poojappura, Thiruvananthapuram" 
-              width="1448"
-              height="1086"
-              loading="eager"
-              class="w-full h-auto rounded-xl hover:scale-105 transition-transform duration-700 ease-out" 
-            />
+            <picture>
+              <source 
+                type="image/webp" 
+                srcset="/images/samudhra-water-solutions-storefront-poojappura-800.webp 800w, /images/samudhra-water-solutions-storefront-poojappura-1000.webp 1000w, /images/samudhra-water-solutions-storefront-poojappura.webp 1448w"
+                sizes="(max-width: 1024px) 100vw, 480px"
+              />
+              <img 
+                src="/images/samudhra-water-solutions-storefront-poojappura.webp" 
+                alt="Samudhra Water Solutions office in Poojappura, Thiruvananthapuram, Kerala" 
+                width="1448"
+                height="1086"
+                loading="eager"
+                fetchpriority="high"
+                class="w-full h-auto rounded-xl hover:scale-105 transition-transform duration-700 ease-out" 
+              />
+            </picture>
           </div>
         </div>
       </div>
@@ -248,7 +256,7 @@ import Footer from '../components/Footer.astro';
             class="w-full h-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]"
             allowfullscreen=""
             loading="lazy"
-            title="Samudhra Water Solutions - Poojapura, Thiruvananthapuram">
+            title="Samudhra Water Solutions - Poojappura, Thiruvananthapuram">
           </iframe>
         </div>
 

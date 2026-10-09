@@ -19,7 +19,9 @@
     "nodemailer": "^9.0.2"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^26.0.1",
-    "@types/nodemailer": "^8.0.1"
+    "@types/nodemailer": "^8.0.1",
+    "tailwindcss": "^4.3.3"
   }
 }

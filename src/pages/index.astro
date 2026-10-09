@@ -486,7 +486,7 @@ const homeFaqSchema = {
               </div>
             </div>
             
-            <a href="/service?filter=hard-water" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
+            <a href="/services/water-softener" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
               View Softener Services
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
@@ -551,7 +551,7 @@ const homeFaqSchema = {
               </div>
             </div>
             
-            <a href="/service?filter=iron-water" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
+            <a href="/services/iron-removal-plant" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
               View Iron Filter Services
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
@@ -616,7 +616,7 @@ const homeFaqSchema = {
               </div>
             </div>
             
-            <a href="/service?filter=salty-water" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
+            <a href="/services/ro-plant" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
               View RO Plant Services
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
@@ -681,7 +681,7 @@ const homeFaqSchema = {
               </div>
             </div>
             
-            <a href="/service?filter=waste-water" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
+            <a href="/services/sewage-treatment-plant" class="w-full inline-flex items-center justify-center min-h-[38px] px-4 py-2 bg-[#024095] hover:bg-[#07bee8] text-white text-[10px] font-black uppercase tracking-wider rounded-xl shadow-xs transition-colors gap-2 mt-auto">
               View Wastewater Services
               <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
@@ -1240,15 +1240,22 @@ const homeFaqSchema = {
         <div class="lg:col-span-6">
           <div class="w-full rounded-3xl overflow-hidden border border-slate-200/80 shadow-2xl p-2.5 bg-white group">
             <div class="relative overflow-hidden rounded-2xl">
-              <img 
-                src="/images/samudhra-water-solutions-storefront-poojappura.png" 
-                alt="Samudhra Water Solutions storefront and showroom in Poojappura, Thiruvananthapuram" 
-                width="1448"
-                height="1086"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700 ease-out" 
-              />
+              <picture>
+                <source 
+                  type="image/webp" 
+                  srcset="/images/samudhra-water-solutions-storefront-poojappura-800.webp 800w, /images/samudhra-water-solutions-storefront-poojappura-1000.webp 1000w, /images/samudhra-water-solutions-storefront-poojappura.webp 1448w"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
+                />
+                <img 
+                  src="/images/samudhra-water-solutions-storefront-poojappura.webp" 
+                  alt="Samudhra Water Solutions office in Poojappura, Thiruvananthapuram, Kerala" 
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700 ease-out" 
+                />
+              </picture>
               <div class="absolute bottom-3 left-3 bg-[#024095]/90 backdrop-blur-md text-white px-3 py-1.5 rounded-lg text-[10px] font-black uppercase tracking-widest border border-white/20">
                 Poojappura Showroom &amp; Lab Hub
               </div>

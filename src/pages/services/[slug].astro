@@ -45,6 +45,30 @@ const servicePageSchema = {
           "text": faq.answer
         }
       }))
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${serviceCanonicalUrl}/#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.samudhrawatersolutions.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.samudhrawatersolutions.in/service"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": service.title,
+          "item": serviceCanonicalUrl
+        }
+      ]
     }
   ]
 };
@@ -115,6 +139,15 @@ const getTrustIcon = (iconName) => {
 
     <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 w-full text-white">
       <div class="max-w-3xl space-y-6">
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-[11px] sm:text-xs text-slate-300 font-semibold uppercase tracking-wider">
+          <a href="/" class="hover:text-[#07bee8] transition-colors">Home</a>
+          <span class="text-slate-400">/</span>
+          <a href="/service" class="hover:text-[#07bee8] transition-colors">Services</a>
+          <span class="text-slate-400">/</span>
+          <span class="text-[#07bee8] font-bold" aria-current="page">{service.title}</span>
+        </nav>
+
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight uppercase">
           {service.title}
         </h1>
