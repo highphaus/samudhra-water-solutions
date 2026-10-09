@@ -13,30 +13,26 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+const postCanonicalUrl = `https://www.samudhrawatersolutions.in/blog/${post.slug}`;
 
 // Article Schema JSON-LD
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": `${postCanonicalUrl}/#article`,
   "headline": post.title,
   "description": post.metaDescription,
-  "image": new URL(post.image, Astro.url).toString(),
+  "image": new URL(post.image, "https://www.samudhrawatersolutions.in").toString(),
   "datePublished": "2026-08-14",
   "author": {
-    "@type": "Organization",
-    "name": "Samudhra Water Solutions"
+    "@id": "https://www.samudhrawatersolutions.in/#organization"
   },
   "publisher": {
-    "@type": "Organization",
-    "name": "Samudhra Water Solutions",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.samudhrawatersolutions.in/images/logo-preview.png"
-    }
+    "@id": "https://www.samudhrawatersolutions.in/#organization"
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": Astro.url.href
+    "@id": postCanonicalUrl
   }
 };
 
@@ -46,7 +42,7 @@ const otherPosts = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3);
 <Layout 
   title={post.metaTitle}
   description={post.metaDescription}
-  canonicalUrl={Astro.url.href}
+  canonicalUrl={postCanonicalUrl}
   schema={articleSchema}
 >
   <Navbar />

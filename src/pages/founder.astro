@@ -3,12 +3,26 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+const founderSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.samudhrawatersolutions.in/founder#person",
+  "name": "Rajesh Kumar V K",
+  "jobTitle": "Managing Director",
+  "worksFor": {
+    "@id": "https://www.samudhrawatersolutions.in/#organization"
+  },
+  "url": "https://www.samudhrawatersolutions.in/founder",
+  "image": "https://www.samudhrawatersolutions.in/images/founder.jpeg",
+  "telephone": "+917012206891"
+};
 ---
 
 <Layout 
   title="Founder Message | Samudhra Water Solutions"
   description="Founder message by Rajesh Kumar V K, Managing Director of Samudhra Water Solutions. Over 15+ years of water treatment experience in Kerala (Est. 2009)."
-  canonicalUrl={Astro.url.href}
+  canonicalUrl="https://www.samudhrawatersolutions.in/founder"
+  schema={founderSchema}
 >
   <Navbar />
 

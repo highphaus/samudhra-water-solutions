@@ -14,18 +14,39 @@ export async function getStaticPaths() {
 
 const { service } = Astro.props;
 
-// Format the FAQ schema JSON-LD
-const faqSchema = {
+const serviceCanonicalUrl = `https://www.samudhrawatersolutions.in/services/${service.slug}`;
+
+// Format the Service and FAQ schema JSON-LD linked to canonical organization
+const servicePageSchema = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": service.faqs.map(faq => ({
-    "@type": "Question",
-    "name": faq.question,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": faq.answer
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${serviceCanonicalUrl}/#service`,
+      "name": service.title,
+      "description": service.metaDescription,
+      "provider": {
+        "@id": "https://www.samudhrawatersolutions.in/#organization"
+      },
+      "areaServed": [
+        { "@type": "State", "name": "Kerala" },
+        { "@type": "City", "name": "Thiruvananthapuram" }
+      ],
+      "url": serviceCanonicalUrl
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${serviceCanonicalUrl}/#faq`,
+      "mainEntity": service.faqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.answer
+        }
+      }))
     }
-  }))
+  ]
 };
 
 // SVG Icon Helper Component/Function to keep templates clean
@@ -76,8 +97,8 @@ const getTrustIcon = (iconName) => {
 <Layout 
   title={service.metaTitle}
   description={service.metaDescription}
-  canonicalUrl={Astro.url.href}
-  schema={faqSchema}
+  canonicalUrl={serviceCanonicalUrl}
+  schema={servicePageSchema}
 >
   <Navbar />
 

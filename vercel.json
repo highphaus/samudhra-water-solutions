@@ -81,24 +81,6 @@
       ]
     },
     {
-      "source": "/blog/monsoon-wardrobe-essentials-bangalore",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
-    },
-    {
-      "source": "/(wardrobe|styling|fashion|categories)(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
-    },
-    {
       "source": "/images/(.*)",
       "headers": [
         {

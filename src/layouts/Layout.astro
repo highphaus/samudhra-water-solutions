@@ -33,13 +33,20 @@ try {
   pageCanonical = `${businessInfo.canonicalBase}${cleanPath === '/' ? '/' : cleanPath}`;
 }
 const metaImageUrl = new URL(image, businessInfo.canonicalBase).toString();
+const canonicalLogoUrl = `${businessInfo.canonicalBase}${businessInfo.logoImage}`;
+const canonicalStorefrontUrl = `${businessInfo.canonicalBase}${businessInfo.storefrontImage}`;
 
-// Base WebSite Schema
+// Canonical WebSite Schema
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": `${businessInfo.canonicalBase}/#website`,
   "name": "Samudhra Water Solutions",
+  "alternateName": "Samudhra",
   "url": `${businessInfo.canonicalBase}/`,
+  "publisher": {
+    "@id": `${businessInfo.canonicalBase}/#organization`
+  },
   "potentialAction": {
     "@type": "SearchAction",
     "target": `${businessInfo.canonicalBase}/service?filter={search_term_string}`,
@@ -47,20 +54,49 @@ const websiteSchema = {
   }
 };
 
-// Base LocalBusiness Schema
-const localBusinessSchema = {
+// Canonical Organization & LocalBusiness Schema
+const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "ProfessionalService"],
+  "@id": `${businessInfo.canonicalBase}/#organization`,
   "name": businessInfo.name,
-  "image": metaImageUrl,
-  "@id": `${businessInfo.canonicalBase}/`,
+  "alternateName": businessInfo.brandName,
+  "legalName": businessInfo.legalName,
   "url": `${businessInfo.canonicalBase}/`,
+  "logo": {
+    "@type": "ImageObject",
+    "@id": `${businessInfo.canonicalBase}/#logo`,
+    "url": canonicalLogoUrl,
+    "contentUrl": canonicalLogoUrl,
+    "caption": "Samudhra Water Solutions Official Logo"
+  },
+  "image": [
+    canonicalStorefrontUrl,
+    canonicalLogoUrl,
+    metaImageUrl
+  ],
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "@id": `${businessInfo.canonicalBase}/#storefront-image`,
+    "url": canonicalStorefrontUrl,
+    "contentUrl": canonicalStorefrontUrl,
+    "caption": "Samudhra Water Solutions storefront and showroom in Poojappura, Thiruvananthapuram, Kerala",
+    "representativeOfPage": true
+  },
   "telephone": businessInfo.primaryPhoneClean,
+  "email": businessInfo.emails[0],
   "priceRange": "₹₹",
+  "taxID": businessInfo.gstin,
+  "founder": {
+    "@type": "Person",
+    "name": businessInfo.founderName,
+    "jobTitle": businessInfo.founderRole
+  },
+  "foundingDate": businessInfo.foundingYear,
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Soorya Nidhi, TC 42/1231, Main Road, Near Canara Bank, Poojappura",
-    "addressLocality": businessInfo.cityFormal,
+    "streetAddress": businessInfo.streetAddress,
+    "addressLocality": businessInfo.locationName,
     "addressRegion": businessInfo.state,
     "postalCode": businessInfo.postalCode,
     "addressCountry": businessInfo.countryCode
@@ -70,6 +106,38 @@ const localBusinessSchema = {
     "latitude": businessInfo.geoCoordinates.latitude,
     "longitude": businessInfo.geoCoordinates.longitude
   },
+  "hasMap": businessInfo.socials.maps,
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    }
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": businessInfo.primaryPhoneClean,
+      "contactType": "customer service",
+      "areaServed": "IN",
+      "availableLanguage": ["en", "ml"]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": businessInfo.storefrontPhone1Clean,
+      "contactType": "storefront & showroom",
+      "areaServed": "IN",
+      "availableLanguage": ["en", "ml"]
+    }
+  ],
+  "sameAs": [
+    businessInfo.socials.facebook,
+    businessInfo.socials.instagram,
+    businessInfo.socials.linkedin,
+    businessInfo.socials.youtube,
+    businessInfo.socials.maps
+  ],
   "areaServed": [
     { "@type": "State", "name": "Kerala" },
     { "@type": "City", "name": "Thiruvananthapuram" },
@@ -111,17 +179,20 @@ const localBusinessSchema = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={pageCanonical} />
     <meta property="og:image" content={metaImageUrl} />
+    <meta property="og:image:alt" content="Samudhra Water Solutions - Water Treatment Solutions Kerala" />
     <meta property="og:site_name" content="Samudhra Water Solutions" />
+    <meta property="og:locale" content="en_IN" />
     
     <!-- Twitter sharing -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={metaImageUrl} />
+    <meta name="twitter:image:alt" content="Samudhra Water Solutions - Water Treatment Solutions Kerala" />
 
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
-    <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
     <!-- Tailwind CSS Runtime Engine -->
     <script is:inline src="https://cdn.tailwindcss.com"></script>

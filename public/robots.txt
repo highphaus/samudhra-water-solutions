@@ -2,5 +2,16 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+# Explicit search engine crawler allowances
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+# OpenAI Search crawler for AI-powered search visibility
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
 Sitemap: https://www.samudhrawatersolutions.in/sitemap-index.xml
 Sitemap: https://www.samudhrawatersolutions.in/sitemap.xml
+
