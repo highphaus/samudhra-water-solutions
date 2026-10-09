@@ -194,6 +194,7 @@ const organizationSchema = {
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+    {import.meta.env.DEV && <script is:inline src="https://cdn.tailwindcss.com"></script>}
 
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
     <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
