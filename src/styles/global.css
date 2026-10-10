@@ -41,6 +41,27 @@
   padding-inline: var(--space-container-px);
 }
 
+/* ── Universal Reliable Gradient Fallbacks (Guaranteed cross-browser) ── */
+.bg-gradient-to-b {
+  background-image: linear-gradient(180deg, var(--tw-gradient-stops, #023579, #012456));
+  background-color: #023579;
+}
+.bg-gradient-to-br {
+  background-image: linear-gradient(135deg, var(--tw-gradient-stops, #024095, #011c44));
+  background-color: #024095;
+}
+.bg-gradient-to-tr {
+  background-image: linear-gradient(45deg, var(--tw-gradient-stops, #024095, #07bee8));
+  background-color: #024095;
+}
+.bg-gradient-to-r {
+  background-image: linear-gradient(90deg, var(--tw-gradient-stops, #024095, #07bee8));
+  background-color: #024095;
+}
+.bg-gradient-to-t {
+  background-image: linear-gradient(0deg, var(--tw-gradient-stops, #024095, transparent));
+}
+
 /* ── Section Spacing ── */
 .section-pad {
   padding-block: var(--space-section);
