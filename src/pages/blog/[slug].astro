@@ -76,7 +76,8 @@ const otherPosts = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3);
   <Navbar />
 
   <!-- ARTICLE HEADER -->
-  <section class="bg-gradient-to-b from-[#e0f7fc] to-[#FAF9F6] pt-28 sm:pt-36 pb-12 sm:pb-16 border-b border-slate-200/60 relative overflow-hidden">
+  <section class="bg-[#FAF9F6] text-slate-900 pt-28 sm:pt-36 pb-12 sm:pb-16 border-b border-slate-200/60 relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-[#07bee8]/10 rounded-full blur-3xl pointer-events-none"></div>
     <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
       <div class="flex items-center gap-3 mb-4">
         <a href="/blog" class="text-xs font-bold text-[#024095] hover:text-[#07bee8] flex items-center gap-1 transition-colors">
@@ -117,7 +118,7 @@ const otherPosts = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3);
       <div class="prose prose-slate max-w-none text-slate-800 leading-relaxed space-y-6" set:html={post.content} />
 
       <!-- CONVERSION CTA CARD -->
-      <div class="my-12 p-6 sm:p-8 bg-gradient-to-br from-[#024095] to-[#011c44] text-white rounded-3xl shadow-xl relative overflow-hidden">
+      <div class="my-12 p-6 sm:p-8 bg-[#024095] bg-gradient-to-br from-[#024095] to-[#011c44] text-white rounded-3xl shadow-xl relative overflow-hidden" style="background: linear-gradient(135deg, #024095 0%, #011c44 100%); background-color: #024095;">
         <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-[#07bee8]/20 rounded-full blur-2xl"></div>
         <div class="relative z-10 space-y-4">
           <span class="text-[10px] font-black uppercase tracking-[0.3em] text-[#07bee8]">Water Testing & Consultation</span>

@@ -382,7 +382,7 @@ const organizationSchema = {
     <!-- FLOATING CHATBOT WINDOW (Fixed Responsive Positioning) -->
     <div id="chat-window" class="hidden fixed bottom-20 right-4 sm:bottom-24 sm:right-6 w-[calc(100vw-2rem)] sm:w-[360px] max-w-[380px] h-[460px] sm:h-[500px] max-h-[calc(100vh-6.5rem)] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden transition-all duration-300 z-[99999]">
       <!-- Chat Header -->
-      <div class="bg-gradient-to-r from-[#024095] to-[#011c44] text-white p-3.5 sm:p-4 flex items-center justify-between shadow-md flex-shrink-0">
+      <div class="bg-[#024095] bg-gradient-to-r from-[#024095] to-[#011c44] text-white p-3.5 sm:p-4 flex items-center justify-between shadow-md flex-shrink-0" style="background: linear-gradient(90deg, #024095 0%, #011c44 100%); background-color: #024095;">
         <div class="flex items-center gap-2.5">
           <div class="relative w-8 h-8 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
             <svg class="w-4 h-4 text-[#07bee8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -457,7 +457,7 @@ const organizationSchema = {
           class="flex-1 px-3 py-2 bg-slate-100 text-slate-800 text-[11px] sm:text-xs rounded-xl focus:outline-none focus:ring-1 focus:ring-[#024095]/50 border border-transparent focus:bg-white transition-all"
           required
         />
-        <button type="submit" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#024095] text-white hover:bg-[#07bee8] hover:scale-105 transition-all flex items-center justify-center shrink-0 shadow-md" aria-label="Send Message">
+        <button type="submit" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#024095] text-white hover:bg-[#07bee8] hover:scale-105 transition-all flex items-center justify-center shrink-0 shadow-md" style="background-color: #024095;" aria-label="Send Message">
           <svg class="w-4 h-4 sm:w-5 sm:h-5 text-white fill-current pl-0.5" viewBox="0 0 24 24">
             <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
           </svg>
@@ -476,7 +476,8 @@ const organizationSchema = {
         <button
           id="chat-toggle-btn"
           type="button"
-          class="w-11 h-11 sm:w-14 sm:h-14 bg-gradient-to-tr from-[#024095] to-[#07bee8] text-white hover:shadow-xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center rounded-full relative shadow-xl border-2 border-white cursor-pointer"
+          class="w-11 h-11 sm:w-14 sm:h-14 bg-[#024095] bg-gradient-to-tr from-[#024095] to-[#07bee8] text-white hover:shadow-xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center rounded-full relative shadow-xl border-2 border-white cursor-pointer"
+          style="background: linear-gradient(135deg, #024095 0%, #07bee8 100%); background-color: #024095;"
           aria-label="Open Water Solutions Assistant Chatbot"
         >
           <svg class="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -493,7 +494,8 @@ const organizationSchema = {
         </span>
         <a
           href="tel:+919645830994"
-          class="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#024095] to-[#07bee8] text-white shadow-xl border-2 border-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer"
+          class="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-[#024095] bg-gradient-to-br from-[#024095] to-[#07bee8] text-white shadow-xl border-2 border-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer"
+          style="background: linear-gradient(135deg, #024095 0%, #07bee8 100%); background-color: #024095;"
           aria-label="Call Support +91 96458 30994"
           title="Call Support +91 96458 30994"
         >

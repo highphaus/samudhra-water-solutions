@@ -41,25 +41,43 @@
   padding-inline: var(--space-container-px);
 }
 
-/* ── Universal Reliable Gradient Fallbacks (Guaranteed cross-browser) ── */
-.bg-gradient-to-b {
-  background-image: linear-gradient(180deg, var(--tw-gradient-stops, #023579, #012456));
+/* ── Samudhra Brand Gradients (Scoped & Guaranteed cross-browser) ── */
+footer.bg-gradient-to-b,
+.bg-gradient-to-b.from-\[\#023579\],
+.bg-gradient-to-b.from-\[\#023377\],
+[class*="from-[#023579]"],
+[class*="from-[#023377]"] {
+  background-image: linear-gradient(180deg, #023579 0%, #024095 50%, #012456 100%);
   background-color: #023579;
 }
-.bg-gradient-to-br {
-  background-image: linear-gradient(135deg, var(--tw-gradient-stops, #024095, #011c44));
+
+.bg-gradient-to-br.from-\[\#024095\],
+[class*="from-[#024095]"][class*="to-[#011c44]"],
+[class*="from-[#024095]"][class*="to-[#012b68]"] {
+  background-image: linear-gradient(135deg, #024095 0%, #011c44 100%);
   background-color: #024095;
 }
-.bg-gradient-to-tr {
-  background-image: linear-gradient(45deg, var(--tw-gradient-stops, #024095, #07bee8));
+
+.bg-gradient-to-r.from-\[\#024095\],
+[class*="from-[#024095]"][class*="to-[#011c44]"] {
+  background-image: linear-gradient(90deg, #024095 0%, #011c44 100%);
   background-color: #024095;
 }
-.bg-gradient-to-r {
-  background-image: linear-gradient(90deg, var(--tw-gradient-stops, #024095, #07bee8));
-  background-color: #024095;
+
+[class*="from-[#07bee8]"][class*="to-[#024095]"] {
+  background-image: linear-gradient(90deg, #07bee8 0%, #024095 100%);
 }
-.bg-gradient-to-t {
-  background-image: linear-gradient(0deg, var(--tw-gradient-stops, #024095, transparent));
+
+#chat-toggle-btn,
+.bg-gradient-to-tr.from-\[\#024095\],
+[class*="from-[#024095]"][class*="to-[#07bee8]"] {
+  background-image: linear-gradient(135deg, #024095 0%, #07bee8 100%) !important;
+  background-color: #024095 !important;
+}
+
+#chat-window > div:first-child {
+  background-image: linear-gradient(90deg, #024095 0%, #011c44 100%) !important;
+  background-color: #024095 !important;
 }
 
 /* ── Section Spacing ── */
