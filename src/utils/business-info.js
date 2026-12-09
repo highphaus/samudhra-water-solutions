@@ -38,7 +38,7 @@ export const businessInfo = {
     longitude: 76.9749,
   },
   primaryOffer: "Customized residential, commercial and industrial water treatment solutions",
-  consultationOffer: "Free initial water testing and consultation",
+  consultationOffer: "Water testing and consultation",
   canonicalBase: "https://www.samudhrawatersolutions.in",
   storefrontImage: "/images/samudhra-water-solutions-storefront-poojappura.webp",
   storefrontImagePng: "/images/samudhra-water-solutions-storefront-poojappura.png",

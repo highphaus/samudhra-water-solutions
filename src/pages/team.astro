@@ -30,7 +30,7 @@ const teamPhotos = [
     title: "Samudhra Full Crew",
     subtitle: "Company-Wide Team Portrait",
     image: "/images/team/Samudhra%20Full%20crew.jpeg",
-    description: "The complete Samudhra Water Solutions crew — engineers, technicians, and support staff united in delivering pure water solutions.",
+    description: "The complete Samudhra Water Solutions crew: engineers, technicians, and support staff united in delivering pure water solutions",
     tag: "FULL CREW"
   }
 ];
@@ -78,7 +78,7 @@ const teamPhotos = [
         {teamPhotos.map((photo) => (
           <div 
             class="bg-[#FAF9F6] rounded-3xl border border-slate-200/80 overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 group cursor-pointer flex flex-col justify-between" 
-            onclick={`openLightbox('${photo.image}', '${photo.title} - ${photo.subtitle}')`}
+            onclick={`openLightbox('${photo.image}', '${photo.title}: ${photo.subtitle}')`}
           >
             <div>
               <div class="aspect-[4/3] overflow-hidden bg-slate-200 relative">
@@ -192,7 +192,7 @@ const teamPhotos = [
       </p>
       <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 pt-2 w-full max-w-md mx-auto">
         <a href="/contact" class="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-3.5 bg-[#07bee8] text-[#024095] font-black text-[11px] sm:text-xs uppercase tracking-wider rounded-xl hover:bg-white transition-all shadow-lg text-center">
-          Book Free Water Testing
+          Book Water Testing
         </a>
         <a href="tel:+919645830994" class="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-3.5 bg-white/10 border-2 border-white/80 text-white font-black text-[11px] sm:text-xs uppercase tracking-wider rounded-xl hover:bg-white hover:text-[#024095] transition-all text-center">
           Call Senior Engineer

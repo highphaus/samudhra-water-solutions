@@ -127,11 +127,11 @@ const otherPosts = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3);
             Don't guess what filter you need. Get your water tested by Samudhra's certified water engineers in Trivandrum and receive a customized treatment recommendation.
           </p>
           <div class="flex flex-col sm:flex-row gap-3 pt-2">
-            <a href="https://wa.me/919645830994?text=Hi%2C+I+read+your+blog+article+about+${encodeURIComponent(post.title)}+and+want+to+book+a+free+water+test."
+            <a href={`https://wa.me/919645830994?text=Hi%2C+I+read+your+blog+article+about+${encodeURIComponent(post.title)}+and+want+to+book+water+testing.`}
                target="_blank"
                rel="noopener noreferrer"
                class="inline-flex items-center justify-center px-6 py-3 bg-[#07bee8] hover:bg-white text-[#024095] font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-md">
-              Book Free Water Test
+              Book Water Testing
             </a>
             <a href="/contact" class="inline-flex items-center justify-center px-6 py-3 bg-transparent border border-white/40 hover:bg-white/10 text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all">
               Contact Our Engineers

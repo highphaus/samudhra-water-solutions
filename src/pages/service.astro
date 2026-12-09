@@ -6,6 +6,7 @@ import Footer from '../components/Footer.astro';
 import { services } from '../utils/services-data.js';
 
 const serviceOrder = [
+  'water-testing',
   'water-treatment-plant',
   'sewage-treatment-plant',
   'effluent-treatment-plant',
@@ -37,7 +38,7 @@ const displayServices = [...services].sort((a, b) => {
 
 <Layout 
   title="Water Treatment Services Across Kerala | Samudhra"
-  description="Comprehensive residential, commercial and industrial water treatment services across Kerala, including iron removal, water softening, RO plants, STP, ETP and water purifier servicing."
+  description="Comprehensive residential, commercial and industrial water treatment services across Kerala, including water testing, iron removal, water softening, RO plants, STP, ETP and water purifier servicing."
   canonicalUrl="https://www.samudhrawatersolutions.in/service"
 >
   <Navbar />

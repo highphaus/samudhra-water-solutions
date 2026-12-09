@@ -5,9 +5,78 @@
 export const services = [
   {
     num: "01",
+    slug: "water-testing",
+    title: "Water Testing & Quality Analysis",
+    tagline: "Accurate laboratory and on-site water testing to engineer the right treatment solution",
+    shortDescription: "Comprehensive physical, chemical, and microbiological water testing for homes, apartments, and industries across Kerala. We test TDS, pH, iron, hardness, turbidity, and bacteria to design the exact system your source water needs.",
+    image: "/images/samudhra%20water%20testing.png",
+    heroImage: "/images/samudhra%20water%20testing.png",
+    categories: ["residential", "commercial", "industrial", "hard-water", "iron-water", "salty-water"],
+    idealFor: ["Homes", "Villas", "Apartments", "Hospitals", "Hotels", "Industries"],
+    benefits: [
+      "Tests TDS, pH, iron & hardness",
+      "Microbiological & coliform checks",
+      "On-site & lab water testing",
+      "Detailed water quality report",
+      "Custom system recommendation"
+    ],
+    problem: {
+      title: "Guessing Water Treatment Wastes Money & Risks Health",
+      description: "Installing a generic filter or purifier without knowing your actual source water chemistry often fails to solve iron staining, hard water scaling, or high TDS. Untested borewell, open well, and municipal supplies can also harbor invisible contaminants and bacteria."
+    },
+    solution: {
+      title: "Water Testing: Science-Backed System Engineering",
+      description: "Our water quality specialists perform detailed testing of your raw water sample either on-site or at our Poojappura testing hub. Based on your exact test parameters, we recommend and calibrate a tailored filtration or purification system that solves the root problem."
+    },
+    features: [
+      { icon: "efficiency", title: "Comprehensive Parameters", description: "Measures TDS, pH balance, total hardness, iron (Fe2+/Fe3+), turbidity, and salinity." },
+      { icon: "maintenance", title: "Microbiological Screening", description: "Checks for harmful coliform bacteria and microbial contamination in drinking water." },
+      { icon: "energy", title: "On-Site & Lab Hub", description: "Bring samples to our Poojappura hub or book an engineer visit across Kerala." },
+      { icon: "lifespan", title: "Detailed Test Report", description: "Clear parameter breakdown comparing your water against BIS drinking water norms." },
+      { icon: "custom", title: "Tailored Recommendations", description: "Every IRP, softener, RO, or WTP proposal is matched to your actual test data." },
+      { icon: "install", title: "Post-Install Verification", description: "Before-and-after water testing to confirm output purity after system commissioning." }
+    ],
+    applications: ["Residential Borewells", "Open Wells", "Apartment Complexes", "Hospitals & Clinics", "Hotels & Restaurants", "Food & Beverage Units", "Industrial Boilers", "Schools & Offices"],
+    process: [
+      { step: 1, title: "Sample Booking", description: "Schedule an on-site visit or drop off a water sample at our Poojappura center." },
+      { step: 2, title: "Sample Collection", description: "Proper raw water collection from your well, borewell, or supply line." },
+      { step: 3, title: "Parameter Testing", description: "Measure TDS, pH, iron, total hardness, turbidity, and microbial indicators." },
+      { step: 4, title: "Report Generation", description: "Compile a clear water quality report highlighting parameters outside safe limits." },
+      { step: 5, title: "Engineer Consultation", description: "Review findings with our certified engineers to select the right treatment." },
+      { step: 6, title: "System Sizing", description: "Receive an exact capacity and filtration design matched to your daily usage." }
+    ],
+    specs: {
+      capacity: ["Single Home Sample", "Multi-Point Commercial Audit", "Industrial Raw & Effluent Testing"],
+      waterSource: ["Borewell", "Open Well", "Municipal Supply", "River Water", "Brackish Water"],
+      applications: ["Residential", "Commercial", "Institutional", "Industrial"]
+    },
+    benefitCards: [
+      { title: "Exact Problem Diagnosis", description: "Pinpoints whether issues stem from iron, hardness, high TDS, or bacteria." },
+      { title: "Avoid Wrong Equipment", description: "Prevents overspending on oversized or mismatched filtration systems." },
+      { title: "BIS Standard Benchmarking", description: "Compares every measured parameter against Indian drinking water standards." },
+      { title: "Fast Turnaround", description: "Quick parameter readings on-site and prompt lab report delivery." },
+      { title: "Before & After Proof", description: "Verifies that installed treatment systems achieve target water quality." },
+      { title: "Periodic Monitoring", description: "Seasonal re-testing tracks monsoon and summer groundwater variations." },
+      { title: "Residential & Industrial", description: "Covers household drinking water as well as boiler and RO feed water." },
+      { title: "Expert Guidance", description: "Direct consultation with experienced Kerala water treatment engineers." }
+    ],
+    faqs: [
+      { question: "What parameters are checked during water testing?", answer: "Our standard water quality testing checks Total Dissolved Solids (TDS), pH, Total Hardness (calcium and magnesium), Iron content, turbidity, odor, and microbiological/coliform indicators depending on your water source." },
+      { question: "How do I collect a water sample for testing?", answer: "Use a clean, rinsed plastic or glass bottle (500 ml to 1 liter), let the tap or borewell pump run for a minute before filling, seal it tightly, and bring it to our Poojappura showroom or book an on-site technician visit." },
+      { question: "Why should I test my water before buying a purifier or filter?", answer: "Kerala borewell and well water varies significantly even between neighboring properties. Testing ensures you get the exact iron removal, softening, UV, or RO setup needed without paying for unnecessary stages." },
+      { question: "Do you provide on-site water testing?", answer: "Yes, our engineers and field technicians visit homes, apartments, hospitals, and industrial sites across Trivandrum and Kerala to conduct on-site testing and site inspections." },
+      { question: "Can you test water after a treatment plant is installed?", answer: "Yes, we perform before-and-after water testing during commissioning and routine AMC visits to verify ongoing system performance and safe output quality." }
+    ],
+    relatedServices: ["iron-removal-plant", "water-softener", "ro-plant"],
+    metaTitle: "Water Testing & Quality Analysis in Trivandrum & Kerala | Samudhra",
+    metaDescription: "Professional water testing services in Trivandrum & Kerala. Test borewell and well water for TDS, pH, iron, hardness & bacteria to choose the right water treatment system.",
+    keywords: "water testing Trivandrum, water quality testing Kerala, borewell water testing, well water test report, Samudhra water solutions"
+  },
+  {
+    num: "02",
     slug: "uf-plant",
     title: "UF Plant Installation & Maintenance",
-    tagline: "Advanced ultrafiltration for consistently pure, bacteria-free water — built for scale.",
+    tagline: "Advanced ultrafiltration for consistently pure, bacteria-free water, built for scale",
     shortDescription: "Remove suspended solids, bacteria, and harmful particles from water with our high-performance Ultrafiltration (UF) systems. Ideal for pre-treatment, municipal supply, and industrial wastewater recycling.",
     image: "/images/products/Uf%20Plant.jpg",
     heroImage: "/images/products/Uf%20Plant.jpg",
@@ -25,8 +94,8 @@ export const services = [
       description: "Untreated water from borewells, rivers, or municipal lines carries bacteria, viruses, and suspended particles that cause waterborne diseases and damage sensitive industrial equipment. Conventional sand filters often fail to remove micro-level contaminants effectively."
     },
     solution: {
-      title: "UF Plant — Precision Barrier Filtration",
-      description: "Our Ultrafiltration plants use hollow-fibre membranes with pore sizes as small as 0.01 microns to physically remove bacteria, protozoa, and turbidity. The result is crystal-clear, safe water without chemicals — delivered reliably at scale for years."
+      title: "UF Plant: Precision Barrier Filtration",
+      description: "Our Ultrafiltration plants use hollow-fibre membranes with pore sizes as small as 0.01 microns to physically remove bacteria, protozoa, and turbidity. The result is crystal-clear, safe water without chemicals, delivered reliably at scale for years."
     },
     features: [
       { icon: "efficiency", title: "High Efficiency", description: "Removes particles down to 0.01 micron with minimal pressure and energy." },
@@ -72,14 +141,14 @@ export const services = [
     ],
     relatedServices: ["ro-plant", "water-softener", "iron-removal-plant"],
     metaTitle: "UF Plant Installation & Maintenance in Kerala | Samudhra Water Solutions",
-    metaDescription: "Professional UF (Ultrafiltration) plant installation and maintenance services in Kerala. Remove bacteria, turbidity & contaminants. 15+ years experience (Est. 2009). Free water testing.",
+    metaDescription: "Professional UF (Ultrafiltration) plant installation and maintenance services in Kerala. Remove bacteria, turbidity & contaminants. 15+ years experience (Est. 2009). Water testing.",
     keywords: "UF plant Kerala, ultrafiltration plant installation, UF plant maintenance, water treatment Kerala, Samudhra water solutions"
   },
   {
-    num: "02",
+    num: "03",
     slug: "sewage-treatment-plant",
     title: "Sewage Treatment Plant (STP)",
-    tagline: "Engineered sewage treatment systems that protect public health and the environment.",
+    tagline: "Engineered sewage treatment systems that protect public health and the environment",
     shortDescription: "Treat domestic and commercial wastewater to meet environmental discharge standards. Our STP systems ensure safe water disposal or reuse, protecting communities and ecosystems.",
     image: "/images/products/Sewage%20Treatment%20Plant.jpg",
     heroImage: "/images/products/Sewage%20Treatment%20Plant.jpg",
@@ -94,10 +163,10 @@ export const services = [
     ],
     problem: {
       title: "Untreated Sewage Pollutes Water Bodies & Soil",
-      description: "Discharging untreated sewage contaminates rivers, lakes, and groundwater — causing waterborne diseases, environmental degradation, and regulatory penalties. Apartments and commercial facilities above certain capacities are legally mandated to have STPs."
+      description: "Discharging untreated sewage contaminates rivers, lakes, and groundwater, causing waterborne diseases, environmental degradation, and regulatory penalties. Apartments and commercial facilities above certain capacities are legally mandated to have STPs."
     },
     solution: {
-      title: "STP — Compliant Wastewater Treatment",
+      title: "STP: Compliant Wastewater Treatment",
       description: "Our Sewage Treatment Plants use advanced biological and mechanical processes (SBR, MBBR, MBR technologies) to treat wastewater to reusable quality. Treated water can be safely discharged or reused for landscaping, toilet flushing, and cooling towers."
     },
     features: [
@@ -135,7 +204,7 @@ export const services = [
     faqs: [
       { question: "Is an STP mandatory for apartments in Kerala?", answer: "Yes, as per KSPCB regulations, apartments and commercial buildings generating more than 10 KLD (kiloliters per day) of sewage are required to install and operate a Sewage Treatment Plant." },
       { question: "What technology do you use for STPs?", answer: "We design and install SBR (Sequential Batch Reactor), MBBR (Moving Bed Biofilm Reactor), and MBR (Membrane Bioreactor) based STPs depending on capacity, space constraints, and output quality requirements." },
-      { question: "Can treated water from STP be reused?", answer: "Yes, properly treated STP water can be reused for landscaping, toilet flushing, vehicle washing, and cooling tower makeup water — significantly reducing your freshwater consumption." },
+      { question: "Can treated water from STP be reused?", answer: "Yes, properly treated STP water can be reused for landscaping, toilet flushing, vehicle washing, and cooling tower makeup water, significantly reducing your freshwater consumption." },
       { question: "How much does STP installation cost?", answer: "Cost varies based on capacity, technology, site conditions, and civil work requirements. Contact us for a detailed site assessment and customized quotation." },
       { question: "How often does an STP need maintenance?", answer: "Regular maintenance includes daily checks, weekly sludge removal, and monthly equipment servicing. Our AMC plans cover all operational and maintenance requirements." },
       { question: "What is the lifespan of an STP?", answer: "A well-maintained STP can operate efficiently for 15-25 years. Mechanical components may need periodic replacement, but the civil structure lasts much longer." },
@@ -148,10 +217,10 @@ export const services = [
     keywords: "STP installation Kerala, sewage treatment plant, KSPCB compliance, wastewater treatment, Samudhra water solutions"
   },
   {
-    num: "03",
+    num: "04",
     slug: "effluent-treatment-plant",
     title: "Effluent Treatment Plant (ETP)",
-    tagline: "Industrial wastewater treatment engineered for compliance, sustainability, and zero liquid discharge.",
+    tagline: "Industrial wastewater treatment engineered for compliance, sustainability, and zero liquid discharge",
     shortDescription: "Treat industrial wastewater containing chemicals, heavy metals, and organic pollutants before discharge. Our ETP systems ensure regulatory compliance and protect the environment.",
     image: "/images/products/Effluent%20Treatment%20Plant.jpg",
     heroImage: "/images/products/Effluent%20Treatment%20Plant.jpg",
@@ -169,8 +238,8 @@ export const services = [
       description: "Industrial processes generate wastewater laden with heavy metals, chemicals, oils, and toxic organic compounds. Discharging untreated effluent leads to soil contamination, water body pollution, ecosystem damage, and severe regulatory penalties including facility shutdown orders."
     },
     solution: {
-      title: "ETP — Industry-Specific Treatment Engineering",
-      description: "Our Effluent Treatment Plants are custom-engineered for each industry's specific pollutant profile. Using physical, chemical, and biological treatment stages, we reduce BOD, COD, TSS, and specific contaminants to meet all discharge norms — or achieve Zero Liquid Discharge (ZLD)."
+      title: "ETP: Industry-Specific Treatment Engineering",
+      description: "Our Effluent Treatment Plants are custom-engineered for each industry's specific pollutant profile. Using physical, chemical, and biological treatment stages, we reduce BOD, COD, TSS, and specific contaminants to meet all discharge norms, or achieve Zero Liquid Discharge (ZLD)."
     },
     features: [
       { icon: "efficiency", title: "Industry-Specific Design", description: "Custom treatment process tailored to your industry's effluent characteristics." },
@@ -209,7 +278,7 @@ export const services = [
       { question: "Is an ETP mandatory for industries?", answer: "Yes, industries generating polluting effluent are legally required to install ETPs as per KSPCB and CPCB regulations. Non-compliance can result in heavy fines, closure orders, and legal action." },
       { question: "What industries need ETPs?", answer: "Textile & dyeing, pharmaceutical, chemical manufacturing, food processing, electroplating, automotive, paper & pulp, dairy, and any industry generating contaminated wastewater require ETPs." },
       { question: "How much does an ETP cost?", answer: "ETP costs vary significantly based on effluent type, volume, treatment complexity, and discharge standards required. Contact us for a detailed effluent analysis and customized quotation." },
-      { question: "Can treated water be reused in production?", answer: "Yes, with proper treatment including tertiary stages, ETP-treated water can be recycled for cooling, washing, and even some production processes — reducing freshwater intake significantly." },
+      { question: "Can treated water be reused in production?", answer: "Yes, with proper treatment including tertiary stages, ETP-treated water can be recycled for cooling, washing, and even some production processes, reducing freshwater intake significantly." },
       { question: "What is Zero Liquid Discharge (ZLD)?", answer: "ZLD is an advanced treatment approach where all wastewater is recovered for reuse, leaving only solid waste for disposal. We design ZLD systems using evaporators, crystallizers, and membrane technologies." },
       { question: "How often does an ETP need maintenance?", answer: "ETPs require daily operational checks, weekly chemical dosing optimization, and monthly equipment maintenance. Our AMC plans cover comprehensive operational support." },
       { question: "Do you provide operator training?", answer: "Yes, we provide complete training for your operations team on system operation, chemical dosing, troubleshooting, and compliance reporting procedures." }
@@ -220,10 +289,10 @@ export const services = [
     keywords: "ETP installation Kerala, effluent treatment plant, industrial wastewater treatment, KSPCB compliance, Samudhra water solutions"
   },
   {
-    num: "04",
+    num: "05",
     slug: "dm-plant",
     title: "De-Mineralizing (DM) Plant",
-    tagline: "Ultra-pure demineralized water for critical industrial processes and laboratories.",
+    tagline: "Ultra-pure demineralized water for critical industrial processes and laboratories",
     shortDescription: "Produce highly purified water free from dissolved minerals and salts for pharmaceutical, power generation, electronics, and laboratory applications with our precision DM plant systems.",
     image: "/images/products/DM%20plant.jpg",
     heroImage: "/images/products/DM%20plant.jpg",
@@ -238,11 +307,11 @@ export const services = [
     ],
     problem: {
       title: "Dissolved Minerals Damage Industrial Equipment",
-      description: "Water containing dissolved minerals causes scaling in boilers and heat exchangers, contaminates pharmaceutical products, damages electronic components, and produces unreliable laboratory results. Standard filtration cannot remove dissolved ions — specialized treatment is essential."
+      description: "Water containing dissolved minerals causes scaling in boilers and heat exchangers, contaminates pharmaceutical products, damages electronic components, and produces unreliable laboratory results. Standard filtration cannot remove dissolved ions, so specialized treatment is essential."
     },
     solution: {
-      title: "DM Plant — Complete Ion Removal",
-      description: "Our DM Plants use high-grade ion exchange resins in cation and anion beds to remove virtually all dissolved minerals, salts, and ions from water. The result is ultra-pure demineralized water with near-zero conductivity — meeting the most stringent industrial standards."
+      title: "DM Plant: Complete Ion Removal",
+      description: "Our DM Plants use high-grade ion exchange resins in cation and anion beds to remove virtually all dissolved minerals, salts, and ions from water. The result is ultra-pure demineralized water with near-zero conductivity, meeting the most stringent industrial standards."
     },
     features: [
       { icon: "efficiency", title: "Ultra-Pure Output", description: "Produces water with less than 1 µS/cm conductivity for critical applications." },
@@ -292,10 +361,10 @@ export const services = [
     keywords: "DM plant Kerala, demineralization plant, deionized water, boiler feed water treatment, Samudhra water solutions"
   },
   {
-    num: "05",
+    num: "06",
     slug: "desalination-plant",
     title: "Desalination Water Filtration Plant",
-    tagline: "Converting seawater and brackish water into safe, drinkable freshwater.",
+    tagline: "Converting seawater and brackish water into safe, drinkable freshwater",
     shortDescription: "Solve water scarcity with our advanced desalination systems. We convert seawater and brackish groundwater into potable freshwater for coastal communities, resorts, and industrial facilities.",
     image: "/images/products/Desalination%20Water%20Filtration.jpg",
     heroImage: "/images/products/Desalination%20Water%20Filtration.jpg",
@@ -313,7 +382,7 @@ export const services = [
       description: "Many coastal areas, islands, and water-scarce regions lack access to freshwater despite being surrounded by seawater. Brackish groundwater sources are too salty for direct consumption or agricultural use, and transporting freshwater is expensive and unsustainable."
     },
     solution: {
-      title: "Desalination — Unlimited Freshwater from the Sea",
+      title: "Desalination: Unlimited Freshwater from the Sea",
       description: "Our desalination plants use advanced Reverse Osmosis membrane technology with energy recovery devices to convert seawater (up to 45,000 ppm TDS) into safe, potable freshwater. These systems provide a reliable, independent water source for any location."
     },
     features: [
@@ -352,7 +421,7 @@ export const services = [
       { question: "How does desalination work?", answer: "Desalination uses Reverse Osmosis (RO) technology to force seawater through semi-permeable membranes under high pressure. The membranes allow water molecules to pass through while blocking salt and other dissolved solids, producing clean freshwater." },
       { question: "Is desalinated water safe to drink?", answer: "Yes, desalinated water meets WHO drinking water standards. After RO treatment, the water undergoes post-treatment including remineralization and disinfection to ensure it is safe, healthy, and pleasant-tasting." },
       { question: "How much does a desalination plant cost?", answer: "Costs vary based on capacity, water source salinity, and site requirements. Small containerized units start at a competitive price point. Contact us for a customized feasibility study and quotation." },
-      { question: "How much electricity does desalination use?", answer: "Modern desalination plants with energy recovery devices consume approximately 3-5 kWh per cubic meter of freshwater produced — significantly less than older systems. We optimize energy efficiency in every design." },
+      { question: "How much electricity does desalination use?", answer: "Modern desalination plants with energy recovery devices consume approximately 3-5 kWh per cubic meter of freshwater produced, significantly less than older systems. We optimize energy efficiency in every design." },
       { question: "What happens to the salt/brine?", answer: "Concentrated brine is managed through controlled dilution and environmentally responsible discharge. We design brine disposal systems that minimize environmental impact while complying with all regulations." },
       { question: "Can desalination treat brackish water too?", answer: "Yes, brackish water (TDS 1,000-15,000 ppm) is actually easier and less energy-intensive to desalinate than seawater. We design systems optimized for the specific salinity of your water source." },
       { question: "How long does a desalination plant last?", answer: "The civil and mechanical infrastructure lasts 20-25+ years. RO membranes typically need replacement every 3-5 years, and pumps and instruments are serviced periodically through our AMC programs." },
@@ -364,10 +433,10 @@ export const services = [
     keywords: "desalination plant Kerala, seawater RO, brackish water treatment, water scarcity solution, Samudhra water solutions"
   },
   {
-    num: "06",
+    num: "07",
     slug: "iron-removal-plant",
     title: "Iron Removal Plant (IRP)",
-    tagline: "Eliminate iron stains, metallic taste, and unpleasant odor from your water supply.",
+    tagline: "Eliminate iron stains, metallic taste, and unpleasant odor from your water supply",
     shortDescription: "Remove excess iron from borewell water to eliminate stains, metallic taste, and unpleasant odor. Our IRP systems deliver crystal-clear, iron-free water for homes, businesses, and industries.",
     image: "/images/products/Iron%20Remover%20Plant%20IRP.jpg",
     heroImage: "/images/products/Iron%20Remover%20Plant%20IRP.jpg",
@@ -385,11 +454,11 @@ export const services = [
       description: "High iron content in borewell water is a common problem across Kerala. Iron causes reddish-brown stains on fixtures, metallic taste in food and drinks, unpleasant odor, clogged pipes, and damaged appliances. It also discolors laundry and makes water visually unappealing."
     },
     solution: {
-      title: "IRP — Advanced Iron Removal Technology",
+      title: "IRP: Advanced Iron Removal Technology",
       description: "Our Iron Removal Plants use a combination of aeration, oxidation, and media filtration (catalytic media/manganese greensand) to convert dissolved ferrous iron into filterable ferric particles. The result is crystal-clear, odor-free water with iron levels below 0.1 ppm."
     },
     features: [
-      { icon: "efficiency", title: "High Iron Removal", description: "Reduces iron from 5+ ppm to below 0.1 ppm — exceeding BIS drinking water standards." },
+      { icon: "efficiency", title: "High Iron Removal", description: "Reduces iron from 5+ ppm to below 0.1 ppm, exceeding BIS drinking water standards." },
       { icon: "maintenance", title: "Auto-Backwash", description: "Automatic backwash systems clean the filter media, maintaining consistent performance." },
       { icon: "energy", title: "Chemical-Free Option", description: "Aeration-based designs remove iron without chemicals for residential applications." },
       { icon: "lifespan", title: "Durable Media", description: "Premium filter media lasts 5-7 years before needing replacement." },
@@ -422,8 +491,8 @@ export const services = [
     ],
     faqs: [
       { question: "How do I know if my water has high iron?", answer: "Signs of high iron include reddish-brown stains on fixtures, metallic taste, yellow/brown discoloration, sediment in water, and iron deposits in pipes. A simple water test can confirm the exact iron level in parts per million (ppm)." },
-      { question: "How much does an Iron Removal Plant cost?", answer: "Residential iron removal systems start at competitive prices. The cost depends on iron concentration, flow rate required, and system capacity. Contact us for free water testing and a customized quote." },
-      { question: "Does the IRP need electricity?", answer: "Basic gravity-fed aeration systems work without electricity. Automated systems with backwash require a small pump. Power consumption is minimal — comparable to a household water pump." },
+      { question: "How much does an Iron Removal Plant cost?", answer: "Residential iron removal systems start at competitive prices. The cost depends on iron concentration, flow rate required, and system capacity. Contact us for water testing and a customized quote." },
+      { question: "Does the IRP need electricity?", answer: "Basic gravity-fed aeration systems work without electricity. Automated systems with backwash require a small pump. Power consumption is minimal, comparable to a household water pump." },
       { question: "How often does the filter media need replacement?", answer: "Premium catalytic media typically lasts 5-7 years with proper backwashing. Manganese greensand may need replacement every 3-5 years depending on iron load and water volume." },
       { question: "Can the IRP also remove manganese?", answer: "Yes, our iron removal systems are designed to remove both iron and manganese simultaneously. The same oxidation and filtration process handles both contaminants effectively." },
       { question: "Will it work for very high iron levels (5+ ppm)?", answer: "Yes, for high iron concentrations, we design multi-stage treatment systems with enhanced aeration and oxidation to handle iron levels exceeding 5 ppm effectively." },
@@ -432,14 +501,14 @@ export const services = [
     ],
     relatedServices: ["water-softener", "ro-plant", "uf-plant"],
     metaTitle: "Iron Removal Plant Installation in Kerala | IRP | Samudhra Water Solutions",
-    metaDescription: "Professional iron removal plant installation in Kerala. Remove iron stains, metallic taste & odor from borewell water. Free water testing. 15+ years experience (Est. 2009).",
+    metaDescription: "Professional iron removal plant installation in Kerala. Remove iron stains, metallic taste & odor from borewell water. Water testing. 15+ years experience (Est. 2009).",
     keywords: "iron removal plant Kerala, IRP installation, iron water treatment, borewell water iron removal, Samudhra water solutions"
   },
   {
-    num: "07",
+    num: "08",
     slug: "ro-plant",
     title: "RO Plant (Reverse Osmosis)",
-    tagline: "High-performance reverse osmosis systems from 250 LPH to 1,00,000 LPH — engineered for purity.",
+    tagline: "High-performance reverse osmosis systems from 250 LPH to 1,00,000 LPH, engineered for purity",
     shortDescription: "From compact 250 LPH systems for offices to massive 1,00,000 LPH industrial plants, our RO systems reduce TDS, remove pathogens, and deliver premium-quality purified water for every scale.",
     image: "/images/products/100000%20LPH%20RO%20plant.jpg",
     heroImage: "/images/products/100000%20LPH%20RO%20plant.jpg",
@@ -454,10 +523,10 @@ export const services = [
     ],
     problem: {
       title: "High TDS & Contaminants Make Water Unsafe",
-      description: "Many water sources across Kerala — borewells, coastal groundwater, and industrial areas — contain dangerously high Total Dissolved Solids (TDS), heavy metals, bacteria, and chemical contaminants. This water is unsafe for drinking, causes equipment scaling, and fails to meet industrial quality standards."
+      description: "Many water sources across Kerala, including borewells, coastal groundwater, and industrial areas, contain dangerously high Total Dissolved Solids (TDS), heavy metals, bacteria, and chemical contaminants. This water is unsafe for drinking, causes equipment scaling, and fails to meet industrial quality standards."
     },
     solution: {
-      title: "RO Plant — Complete Purification at Scale",
+      title: "RO Plant: Complete Purification at Scale",
       description: "Our Reverse Osmosis plants force water through semi-permeable membranes at high pressure, rejecting 95-99% of dissolved solids, bacteria, viruses, and chemical contaminants. With systems from 250 LPH to 1,00,000 LPH, we deliver pure, safe water for any application at any scale."
     },
     features: [
@@ -504,14 +573,14 @@ export const services = [
     ],
     relatedServices: ["uf-plant", "water-softener", "iron-removal-plant"],
     metaTitle: "RO Plant Installation in Kerala | 250 LPH to 1,00,000 LPH | Samudhra Water Solutions",
-    metaDescription: "Commercial & industrial RO plant installation in Kerala. From 250 LPH to 1,00,000 LPH. TDS removal, bacteria elimination. Free water testing. 15+ years experience (Est. 2009).",
+    metaDescription: "Commercial & industrial RO plant installation in Kerala. From 250 LPH to 1,00,000 LPH. TDS removal, bacteria elimination. Water testing. 15+ years experience (Est. 2009).",
     keywords: "RO plant Kerala, reverse osmosis plant installation, commercial RO, industrial RO plant, water purification Kerala"
   },
   {
-    num: "08",
+    num: "09",
     slug: "water-softener",
     title: "Water Softener",
-    tagline: "End hard water problems forever — protect your pipes, appliances, and family.",
+    tagline: "End hard water problems forever and protect your pipes, appliances, and family",
     shortDescription: "Remove hardness-causing calcium, magnesium, and iron ions through proven ion exchange technology. Our water softeners prevent scaling, extend appliance life, and improve daily water quality.",
     image: "/images/products/commerical%20water%20softner.jpg",
     residentialImage: "/images/products/Residential%20Water%20Softner.jpeg",
@@ -530,13 +599,13 @@ export const services = [
       description: "Hard water contains high levels of calcium and magnesium that form white scale deposits inside pipes, water heaters, washing machines, and bathroom fixtures. This reduces water flow, increases energy bills, shortens appliance life, causes dry skin and dull hair, and leaves soap scum on surfaces."
     },
     solution: {
-      title: "Water Softener — Ion Exchange Technology",
+      title: "Water Softener: Ion Exchange Technology",
       description: "Our water softeners use high-capacity resin beads to exchange hardness-causing calcium and magnesium ions with sodium ions. The result is soft water that prevents scaling, protects your plumbing and appliances, improves soap lathering, and leaves skin and hair feeling noticeably softer."
     },
     features: [
       { icon: "efficiency", title: "Complete Softening", description: "Reduces hardness from 500+ ppm to below 50 ppm for genuinely soft water." },
-      { icon: "maintenance", title: "Auto Regeneration", description: "Timer or meter-based automatic regeneration — set it and forget it." },
-      { icon: "energy", title: "No Electricity Needed", description: "Many residential models operate on water pressure alone — zero power consumption." },
+      { icon: "maintenance", title: "Auto Regeneration", description: "Timer or meter-based automatic regeneration: set it and forget it." },
+      { icon: "energy", title: "No Electricity Needed", description: "Many residential models operate on water pressure alone with zero power consumption." },
       { icon: "lifespan", title: "Premium Resins", description: "High-capacity, food-grade resins that last 5-8 years with proper care." },
       { icon: "custom", title: "Right-Sized", description: "Systems sized for your specific hardness level, family size, and water usage." },
       { icon: "install", title: "Same-Day Install", description: "Most residential installations completed within a few hours." }
@@ -558,33 +627,33 @@ export const services = [
     benefitCards: [
       { title: "Scale-Free Pipes", description: "Prevents white calcium deposits inside pipes and fixtures." },
       { title: "Longer Appliance Life", description: "Water heaters, washing machines, and dishwashers last years longer." },
-      { title: "Lower Energy Bills", description: "Scale-free heaters are 30% more efficient — saving electricity costs." },
+      { title: "Lower Energy Bills", description: "Scale-free heaters are 30% more efficient, saving electricity costs." },
       { title: "Better Lathering", description: "Soap and shampoo lather richly, reducing detergent consumption." },
       { title: "Softer Skin & Hair", description: "Soft water is noticeably gentler on skin and leaves hair silkier." },
       { title: "Spot-Free Surfaces", description: "No more white spots on bathroom tiles, faucets, and glassware." },
       { title: "Cleaner Laundry", description: "Clothes feel softer, colors stay brighter, and whites stay white." },
-      { title: "Simple Maintenance", description: "Just add salt periodically — the system handles the rest automatically." }
+      { title: "Simple Maintenance", description: "Just add salt periodically, and the system handles the rest automatically." }
     ],
     faqs: [
       { question: "How do I know if I have hard water?", answer: "Signs include white scale deposits on faucets, poor soap lathering, dry skin after bathing, stiff laundry, and cloudy spots on glassware. A simple water test can measure your exact hardness level in ppm." },
-      { question: "How much does a water softener cost?", answer: "Residential water softeners are very affordably priced. The cost depends on capacity, automation level, and installation requirements. Contact us for free water testing and a customized quote." },
-      { question: "Does a water softener need electricity?", answer: "Many residential models operate purely on water pressure with timer-based mechanical regeneration — no electricity required. Automated digital models may need a small power connection." },
+      { question: "How much does a water softener cost?", answer: "Residential water softeners are very affordably priced. The cost depends on capacity, automation level, and installation requirements. Contact us for water testing and a customized quote." },
+      { question: "Does a water softener need electricity?", answer: "Many residential models operate purely on water pressure with timer-based mechanical regeneration, so no electricity is required. Automated digital models may need a small power connection." },
       { question: "How often do I need to add salt?", answer: "Salt consumption depends on water hardness and daily usage. Typically, residential softeners need salt replenishment every 1-3 months. We provide guidance on the right salt type and quantity." },
       { question: "Is softened water safe to drink?", answer: "Yes, softened water is safe to drink. The sodium added during the ion exchange process is minimal. However, for drinking purposes, we recommend using an RO purifier for the best taste and purity." },
       { question: "Can a softener also remove iron?", answer: "Standard water softeners can handle low iron levels (up to 1-2 ppm). For higher iron content, we recommend a dedicated Iron Removal Plant as a pre-treatment stage before the softener." },
       { question: "How long does a water softener last?", answer: "The softener tank and controls last 15-20 years. The ion exchange resin typically needs replacement every 5-8 years depending on usage and water quality." },
       { question: "Do you service water softeners from other brands?", answer: "Yes, we service and maintain water softeners from all major brands. We can also replace resins, upgrade control valves, and optimize regeneration settings for any existing system." }
     ],
-    relatedServices: ["iron-removal-plant", "ro-plant", "water-tank-cleaning"],
+    relatedServices: ["iron-removal-plant", "ro-plant"],
     metaTitle: "Water Softener Installation in Kerala | Hard Water Treatment | Samudhra Water Solutions",
-    metaDescription: "Professional water softener installation in Kerala. Remove hard water scaling, protect appliances, enjoy softer skin. Free water testing. Residential & commercial solutions.",
+    metaDescription: "Professional water softener installation in Kerala. Remove hard water scaling, protect appliances, enjoy softer skin. Water testing. Residential & commercial solutions.",
     keywords: "water softener Kerala, hard water treatment, water softening plant, calcium removal, Samudhra water solutions"
   },
   {
-    num: "09",
+    num: "10",
     slug: "multibrand-purifier-servicing",
     title: "MultiBrand Water Purifier Servicing",
-    tagline: "Expert repair and maintenance for all water purifier brands — one call, one solution.",
+    tagline: "Expert repair and maintenance for all water purifier brands: one call, one solution",
     shortDescription: "One-stop service center for all water purifier brands. We provide filter replacement, membrane cleaning, repair, and annual maintenance for Kent, Aquaguard, Pureit, LivPure, and all other brands.",
     image: "/images/products/Multibrand%20Water%20Purifiers.png",
     heroImage: "/images/products/Multibrand%20Water%20Purifiers.png",
@@ -599,11 +668,11 @@ export const services = [
     ],
     problem: {
       title: "Unserviced Purifiers Deliver Unsafe Water",
-      description: "Water purifiers need regular maintenance — filter changes, membrane cleaning, and UV lamp replacement. An unserviced purifier can become a breeding ground for bacteria, pass contaminants through worn filters, and ultimately deliver water that is worse than tap water."
+      description: "Water purifiers need regular maintenance, including filter changes, membrane cleaning, and UV lamp replacement. An unserviced purifier can become a breeding ground for bacteria, pass contaminants through worn filters, and ultimately deliver water that is worse than tap water."
     },
     solution: {
-      title: "MultiBrand Servicing — All Brands, One Expert Team",
-      description: "Our trained technicians service water purifiers of every brand — Kent, Aquaguard, Pureit, LivPure, Blue Star, AO Smith, and more. We provide genuine spare parts, expert repairs, and comprehensive AMC plans to keep your purifier performing at its best."
+      title: "MultiBrand Servicing: All Brands, One Expert Team",
+      description: "Our trained technicians service water purifiers of every brand, including Kent, Aquaguard, Pureit, LivPure, Blue Star, AO Smith, and more. We provide genuine spare parts, expert repairs, and comprehensive AMC plans to keep your purifier performing at its best."
     },
     features: [
       { icon: "efficiency", title: "All Brands Covered", description: "Kent, Aquaguard, Pureit, LivPure, Blue Star, AO Smith, and 50+ more brands." },
@@ -611,11 +680,11 @@ export const services = [
       { icon: "energy", title: "Same-Day Service", description: "Quick response with same-day or next-day service across Thiruvananthapuram." },
       { icon: "lifespan", title: "Trained Experts", description: "Certified technicians with deep knowledge of all purifier technologies." },
       { icon: "custom", title: "AMC Plans", description: "Annual maintenance contracts with scheduled visits and priority support." },
-      { icon: "install", title: "Transparent Pricing", description: "Upfront pricing with no hidden charges — full invoice provided." }
+      { icon: "install", title: "Transparent Pricing", description: "Upfront pricing with no hidden charges and a full invoice provided." }
     ],
     applications: ["Residential Homes", "Corporate Offices", "Restaurants & Cafes", "Schools & Colleges", "Clinics & Hospitals", "Hotels & Guest Houses", "Government Offices", "Retail Shops"],
     process: [
-      { step: 1, title: "Service Request", description: "Call, WhatsApp, or book online — tell us your purifier brand and issue." },
+      { step: 1, title: "Service Request", description: "Call, WhatsApp, or book online and tell us your purifier brand and issue." },
       { step: 2, title: "Diagnosis", description: "Our technician inspects your purifier and identifies the problem." },
       { step: 3, title: "Quote Approval", description: "Transparent price quote for parts and service before any work begins." },
       { step: 4, title: "Repair/Service", description: "Expert repair, filter replacement, or complete service performed." },
@@ -628,8 +697,8 @@ export const services = [
       applications: ["Residential", "Commercial", "Institutional"]
     },
     benefitCards: [
-      { title: "Brand-Agnostic", description: "Expert service for 50+ water purifier brands — no brand restrictions." },
-      { title: "Genuine Parts", description: "Only authentic spares used — never cheap knockoffs that compromise quality." },
+      { title: "Brand-Agnostic", description: "Expert service for 50+ water purifier brands with no brand restrictions." },
+      { title: "Genuine Parts", description: "Only authentic spares used, never cheap knockoffs that compromise quality." },
       { title: "Quick Turnaround", description: "Most services completed within 1-2 hours at your home or office." },
       { title: "Transparent Pricing", description: "Clear upfront quotes with no hidden charges or surprise fees." },
       { title: "TDS Verification", description: "Output water quality tested and verified after every service." },
@@ -644,7 +713,7 @@ export const services = [
       { question: "Do you provide doorstep service?", answer: "Yes, all our services are performed at your doorstep. Our technicians carry tools, testing equipment, and common spare parts for on-the-spot service." },
       { question: "Can you repair an old water purifier?", answer: "Yes, we repair purifiers of all ages. If a purifier is beyond economical repair, we'll advise you honestly and offer competitive options for a new system." },
       { question: "Do you use genuine spare parts?", answer: "Yes, we use only genuine/OEM-equivalent spare parts from authorized suppliers. We never use cheap knockoffs that could compromise water quality or purifier performance." },
-      { question: "What is included in your AMC plan?", answer: "Our AMC typically includes 2-3 scheduled service visits, filter replacements, sanitization, TDS testing, and priority emergency support — all at a discounted annual rate." },
+      { question: "What is included in your AMC plan?", answer: "Our AMC typically includes 2-3 scheduled service visits, filter replacements, sanitization, TDS testing, and priority emergency support at a discounted annual rate." },
       { question: "Is there a warranty on service work?", answer: "Yes, all parts replaced carry a manufacturer warranty, and our service work is warranted for 30-90 days depending on the type of repair performed." }
     ],
     relatedServices: ["ro-plant", "iron-removal-plant", "water-softener"],
@@ -653,82 +722,10 @@ export const services = [
     keywords: "water purifier service in Trivandrum, water purifier service Thiruvananthapuram, water purifier repair Kerala, Kent water purifier service Trivandrum, Aquaguard repair center Thiruvananthapuram, RO purifier servicing Kerala, filter cartridge replacement, water purifier AMC Kerala, doorstep purifier repair Trivandrum, Samudhra water solutions"
   },
   {
-    num: "10",
-    slug: "water-tank-cleaning",
-    title: "Water Tank Cleaning",
-    tagline: "Professional water tank cleaning for safe, hygienic water storage — every drop matters.",
-    shortDescription: "Ensure safe, clean water storage with professional tank cleaning. We remove sludge, algae, bacteria, and sediment from overhead and underground tanks using advanced cleaning and disinfection methods.",
-    image: "/images/new_home/water%20cleaning.png",
-    heroImage: "/images/new_home/water%20cleaning.png",
-    categories: ["residential", "commercial"],
-    idealFor: ["Homes", "Apartments", "Hotels", "Hospitals", "Schools", "Offices"],
-    benefits: [
-      "Removes sludge & sediment",
-      "Kills bacteria & algae",
-      "UV/chemical disinfection",
-      "Extends tank life",
-      "Certified cleaning process"
-    ],
-    problem: {
-      title: "Dirty Tanks Contaminate Your Entire Water Supply",
-      description: "Water storage tanks accumulate sludge, sediment, algae, and bacteria over time — even if your source water is clean. An uncleaned tank becomes a breeding ground for pathogens that contaminate every tap in your home. This is a hidden health risk that most families ignore until illness strikes."
-    },
-    solution: {
-      title: "Professional Tank Cleaning & Disinfection",
-      description: "Our certified team performs thorough tank draining, high-pressure cleaning, sludge removal, scrubbing, and UV/chemical disinfection. We ensure your tank is hygienically clean and free from harmful bacteria, giving you genuinely safe water from every tap."
-    },
-    features: [
-      { icon: "efficiency", title: "Deep Cleaning", description: "High-pressure washing removes all sludge, scale, and biofilm deposits." },
-      { icon: "maintenance", title: "Disinfection", description: "UV treatment and food-grade chemical disinfection for complete sanitization." },
-      { icon: "energy", title: "All Tank Types", description: "Overhead, underground, FRP, PVC, concrete, and stainless steel tanks." },
-      { icon: "lifespan", title: "Quick Service", description: "Most residential tanks cleaned and refilled within 2-3 hours." },
-      { icon: "custom", title: "Scheduled Plans", description: "6-month and annual cleaning schedules to maintain consistent hygiene." },
-      { icon: "install", title: "Health Certificate", description: "Water quality testing report provided after every cleaning service." }
-    ],
-    applications: ["Residential Homes", "Apartment Complexes", "Hotels & Resorts", "Hospitals & Clinics", "Schools & Colleges", "Corporate Offices", "Industrial Facilities", "Government Buildings"],
-    process: [
-      { step: 1, title: "Inspection", description: "Assess tank condition, size, access points, and cleaning requirements." },
-      { step: 2, title: "Draining", description: "Carefully drain the tank while minimizing water wastage." },
-      { step: 3, title: "Sludge Removal", description: "Remove all sediment, sludge, and debris from the tank bottom." },
-      { step: 4, title: "Scrubbing", description: "High-pressure scrubbing of walls, floor, and inlet/outlet areas." },
-      { step: 5, title: "Disinfection", description: "UV treatment and/or food-grade chemical disinfection." },
-      { step: 6, title: "Quality Check", description: "Refill, test water quality, and provide a hygiene certificate." }
-    ],
-    specs: {
-      capacity: ["500 L", "1,000 L", "2,000 L", "5,000 L", "10,000 L", "Custom"],
-      waterSource: ["Any Source"],
-      applications: ["Residential", "Commercial", "Institutional", "Industrial"]
-    },
-    benefitCards: [
-      { title: "Safe Drinking Water", description: "Clean tanks mean every tap delivers genuinely safe water." },
-      { title: "Disease Prevention", description: "Removes bacteria, viruses, and parasites that cause waterborne diseases." },
-      { title: "Algae Removal", description: "Eliminates green algae growth that thrives in unclean tanks." },
-      { title: "Better Water Quality", description: "No more sediment, odor, or discoloration from dirty tanks." },
-      { title: "Longer Tank Life", description: "Regular cleaning prevents corrosion and extends tank lifespan." },
-      { title: "Efficient Water Flow", description: "Clean outlets and pipes ensure proper water pressure and flow." },
-      { title: "Documented Hygiene", description: "Water quality reports and cleaning certificates for your records." },
-      { title: "Affordable Service", description: "Competitive pricing with scheduled cleaning plans for ongoing protection." }
-    ],
-    faqs: [
-      { question: "How often should I clean my water tank?", answer: "We recommend cleaning every 6 months for residential tanks and every 3 months for commercial/institutional tanks. Tanks in areas with high sediment or poor water quality may need more frequent cleaning." },
-      { question: "How much does water tank cleaning cost?", answer: "Pricing depends on tank size, type, and location. Residential tank cleaning (500L-2000L) is very affordable. Contact us for a quick quote based on your tank specifications." },
-      { question: "How long does the cleaning process take?", answer: "Most residential tanks (up to 2000L) are cleaned within 2-3 hours including draining, cleaning, disinfection, and refilling. Larger commercial tanks may take 4-6 hours." },
-      { question: "Do I need to be present during cleaning?", answer: "Not necessarily. You can provide access and we'll handle the entire process. However, we recommend being available for the initial inspection and final handover." },
-      { question: "What chemicals do you use for disinfection?", answer: "We use food-grade, WHO-approved disinfectants that are safe for drinking water storage. UV disinfection is also available as a chemical-free option." },
-      { question: "Can you clean underground tanks?", answer: "Yes, we clean all types of tanks — overhead, underground, sump tanks, FRP tanks, PVC tanks, concrete tanks, and stainless steel tanks." },
-      { question: "Do you provide a water quality report?", answer: "Yes, after every cleaning service, we test the water quality and provide a detailed report documenting the before/after condition and water safety parameters." },
-      { question: "Can you set up a regular cleaning schedule?", answer: "Absolutely! We offer 6-month and annual cleaning plans with automatic reminders and priority scheduling for regular customers." }
-    ],
-    relatedServices: ["multibrand-purifier-servicing", "water-softener", "iron-removal-plant"],
-    metaTitle: "Water Tank Cleaning Service in Trivandrum | Samudhra Water Solutions",
-    metaDescription: "Professional water tank cleaning in Thiruvananthapuram. Remove sludge, bacteria & algae. UV disinfection. Overhead & underground tanks. Health certificate provided.",
-    keywords: "water tank cleaning Trivandrum, tank cleaning service Kerala, overhead tank cleaning, underground tank cleaning, Samudhra water solutions"
-  },
-  {
     num: "11",
     slug: "swimming-pool-filtration",
     title: "Swimming Pool Filtration Plant",
-    tagline: "Crystal-clear, safe pool water — engineered for hygiene, aesthetics, and compliance.",
+    tagline: "Crystal-clear, safe pool water engineered for hygiene, aesthetics, and compliance",
     shortDescription: "Maintain crystal-clear, hygienic pool water with our professional filtration systems. We design, install, and maintain complete pool filtration and chemical dosing systems for residential and commercial pools.",
     image: "/images/products/Swimming%20Pool%20Filtration%20Plant.jpeg",
     heroImage: "/images/products/Swimming%20Pool%20Filtration%20Plant.jpeg",
@@ -743,11 +740,11 @@ export const services = [
     ],
     problem: {
       title: "Unfiltered Pool Water Poses Health Risks",
-      description: "Without proper filtration and chemical treatment, swimming pool water quickly becomes a breeding ground for bacteria, algae, and harmful pathogens. Cloudy, green, or smelly pool water is not just unappealing — it causes skin infections, ear infections, and respiratory issues. Commercial pools without proper treatment face regulatory violations."
+      description: "Without proper filtration and chemical treatment, swimming pool water quickly becomes a breeding ground for bacteria, algae, and harmful pathogens. Cloudy, green, or smelly pool water is not just unappealing; it causes skin infections, ear infections, and respiratory issues. Commercial pools without proper treatment face regulatory violations."
     },
     solution: {
-      title: "Pool Filtration — Complete Water Treatment System",
-      description: "Our swimming pool filtration plants combine multi-grade sand filters, high-efficiency circulation pumps, automatic chemical dosing (chlorine/pH), and UV sanitizers to keep your pool water crystal-clear, pathogen-free, and compliant with health standards — year-round."
+      title: "Pool Filtration: Complete Water Treatment System",
+      description: "Our swimming pool filtration plants combine multi-grade sand filters, high-efficiency circulation pumps, automatic chemical dosing (chlorine/pH), and UV sanitizers to keep your pool water crystal-clear, pathogen-free, and compliant with health standards year-round."
     },
     features: [
       { icon: "efficiency", title: "Multi-Grade Filtration", description: "Sand, gravel, and anthracite layers for thorough particle removal down to 10 microns." },
@@ -791,7 +788,7 @@ export const services = [
       { question: "Do you provide pool maintenance contracts?", answer: "Yes, we offer weekly, bi-weekly, and monthly pool maintenance plans covering water testing, chemical balancing, equipment checks, cleaning, and seasonal start-up/shutdown services." },
       { question: "Can you install filtration for an existing pool?", answer: "Absolutely. We design and retrofit filtration systems for existing pools, whether they currently have no filtration or need an outdated system replaced with modern equipment." }
     ],
-    relatedServices: ["uf-plant", "water-tank-cleaning", "multibrand-purifier-servicing"],
+    relatedServices: ["uf-plant", "multibrand-purifier-servicing"],
     metaTitle: "Swimming Pool Filtration Plant in Kerala | Samudhra Water Solutions",
     metaDescription: "Professional swimming pool filtration installation in Kerala. Crystal clear water, auto chemical dosing, energy-efficient pumps. Residential & commercial pools. Expert maintenance.",
     keywords: "pool filtration Kerala, swimming pool filter system, pool water treatment, pool maintenance, Samudhra water solutions"
@@ -800,7 +797,7 @@ export const services = [
     num: "12",
     slug: "water-treatment-plant",
     title: "Water Treatment Plant (WTP)",
-    tagline: "High-capacity commercial & industrial filtration systems for clean, safe water.",
+    tagline: "High-capacity commercial & industrial filtration systems for clean, safe water",
     shortDescription: "Custom-designed Water Treatment Plants (WTP) to eliminate mud, turbidity, suspended solids, heavy metals, and chemical impurities from raw water. Calibrated for commercial establishments, factories, and municipal systems.",
     image: "/images/products/Commerical%20and%20Industrial%20water%20treatment%20plant.jpeg",
     residentialImage: "/images/products/Residential%20water%20treatment%20plant.jpeg",
@@ -819,7 +816,7 @@ export const services = [
       description: "Borewells, open wells, and surface water sources in Kerala often contain high levels of mud, iron, organic particles, turbidity, and chemical impurities. Using raw water directly causes staining of bathroom fixtures, scaling in industrial boilers, skin irritation, and severe health hazards if consumed."
     },
     solution: {
-      title: "WTP — Multi-Stage Physical & Chemical Treatment",
+      title: "WTP: Multi-Stage Physical & Chemical Treatment",
       description: "Our custom-engineered Water Treatment Plants integrate aeration, coagulation, multi-grade sand filtration, activated carbon absorption, and iron removal filters. Every system is custom-designed based on a comprehensive water test report to deliver crystal-clear, safe water at scale."
     },
     features: [
@@ -870,7 +867,7 @@ export const services = [
     num: "13",
     slug: "hot-and-cold-water-dispenser",
     title: "Hot and Cold Water Dispenser",
-    tagline: "Instant purified drinking water at your desired temperature.",
+    tagline: "Instant purified drinking water at your desired temperature",
     shortDescription: "High-performance stainless steel hot, cold, and normal water dispensers with built-in multi-stage RO/UV filtration. Ideal for offices, schools, hospitals, and industrial canteens.",
     image: "/images/products/HOT%20AND%20COLD%20Water%20Dispenser.jpg",
     heroImage: "/images/products/HOT%20AND%20COLD%20Water%20Dispenser.jpg",
@@ -930,7 +927,7 @@ export const services = [
       { question: "How often do the dispenser filters need to be changed?", answer: "For typical office usage, pre-filters and carbon filters should be replaced every 6 months, and the RO membrane/UV lamp replaced annually to maintain optimum water taste and purity." },
       { question: "Does it require a drain connection?", answer: "Yes. If the model includes an RO purifier, the reject water line needs to be routed to a nearby drain. Ambient/drip tray overflow water also requires a drainage point." }
     ],
-    relatedServices: ["uf-plant", "ro-plant", "water-tank-cleaning"],
+    relatedServices: ["uf-plant", "ro-plant"],
     metaTitle: "Hot & Cold Water Dispenser Installation in Kerala | Samudhra",
     metaDescription: "Commercial and industrial hot and cold water dispenser installation services in Kerala. Food-grade SS 304, high cooling/heating capacity, built-in RO+UV filters.",
     keywords: "hot and cold water dispenser Kerala, commercial water dispenser Trivandrum, industrial water cooler, direct piped water dispenser"
@@ -939,7 +936,7 @@ export const services = [
     num: "14",
     slug: "conway-commercial-water-dispenser",
     title: "CONWAY Commercial Water Dispensers",
-    tagline: "Reliable Water. Hygienic Dispensing. Trusted Support.",
+    tagline: "Reliable Water, Hygienic Dispensing, Trusted Support",
     shortDescription: "Samudhra Water Solutions is an authorized dealer of CONWAY Commercial Water Dispensers, offering reliable drinking water solutions for schools, colleges, offices, hospitals, industries, and public facilities. Built with durable stainless-steel construction and designed for high-volume usage, CONWAY dispensers provide safe, hygienic, and convenient access to drinking water.",
     image: "/images/products/CONWAY.jpeg",
     heroImage: "/images/products/CONWAY.jpeg",
@@ -957,7 +954,7 @@ export const services = [
       description: "High-volume facilities like schools, offices, and factories struggle with constant water jar changes and low-capacity domestic coolers. This leads to dry run times, bad water hygiene, and massive single-use plastic waste."
     },
     solution: {
-      title: "CONWAY Commercial Dispensers — Safe & Seamless High Volume",
+      title: "CONWAY Commercial Dispensers: Safe & Seamless High Volume",
       description: "Directly plumbed into your source water with integrated filtration options. CONWAY dispensers deliver continuous hot, cold, and normal water through a food-grade stainless steel body, ensuring zero dry-runs and ultimate hygiene."
     },
     features: [
@@ -988,7 +985,7 @@ export const services = [
       { question: "What is the warranty on CONWAY water dispensers?", answer: "All CONWAY dispensers carry a comprehensive 1-year manufacturer warranty. Samudhra provides authorized installation and local support across Kerala." },
       { question: "Do CONWAY dispensers require external water jars?", answer: "No, these are direct-piped models that connect directly to your building water supply, eliminating the hassle of buying or loading plastic jars." }
     ],
-    relatedServices: ["hot-and-cold-water-dispenser", "ro-plant", "water-tank-cleaning"],
+    relatedServices: ["hot-and-cold-water-dispenser", "ro-plant"],
     metaTitle: "Authorized CONWAY Commercial Water Dispenser Dealer in Kerala",
     metaDescription: "Samudhra Water Solutions is the authorized dealer of CONWAY Commercial Water Dispensers in Kerala. Heavy-duty stainless steel dispensers for schools, offices & factories.",
     keywords: "CONWAY water dispenser Kerala, commercial water cooler, stainless steel dispenser, office water dispenser, Samudhra water solutions"
@@ -997,7 +994,7 @@ export const services = [
     num: "15",
     slug: "aquaguard-water-purifiers",
     title: "Aquaguard Water Purifiers",
-    tagline: "Advanced RO, UV & Active Copper purification for healthy household water.",
+    tagline: "Advanced RO, UV & Active Copper purification for healthy household water",
     shortDescription: "Samudhra Water Solutions is an authorized dealer of Aquaguard Water Purifiers, one of India's most trusted and innovative water purification brands. Designed with advanced RO, UV, UF, and Active Copper technologies, Aquaguard purifiers ensure safe, healthy, and great-tasting drinking water for your family.",
     image: "/images/products/Aquaguard%20Water%20Purifiers.jpeg",
     heroImage: "/images/products/Aquaguard%20Water%20Purifiers.jpeg",
@@ -1015,7 +1012,7 @@ export const services = [
       description: "Tap water from municipal pipes or domestic wells often carries micro-pollutants, heavy metals, chlorine, and viruses that traditional boiling cannot remove. This endangers family health, particularly children and the elderly."
     },
     solution: {
-      title: "Aquaguard Purifiers — Smart Purification Architecture",
+      title: "Aquaguard Purifiers: Smart Purification Architecture",
       description: "Using high-performance membranes and patented mineral infusion technologies, Aquaguard purifiers neutralize viruses and enrich water with trace minerals like copper and zinc, delivering 100% safe drinking water."
     },
     features: [
@@ -1054,7 +1051,7 @@ export const services = [
     num: "16",
     slug: "kent-water-purifiers",
     title: "KENT Water Purifiers",
-    tagline: "House of Purity — India's most trusted Mineral RO water purifiers.",
+    tagline: "House of Purity: India's most trusted Mineral RO water purifiers",
     shortDescription: "Samudhra Water Solutions is proud to be an authorized dealer of KENT Water Purifiers, India's most trusted water purification brand. We offer a complete range of KENT water purifiers including RO, UV, UF, Alkaline, Copper-enriched, and Smart IoT-enabled models designed to deliver safe, healthy, and great-tasting drinking water.",
     image: "/images/products/KENT%20Water%20Purifiers.jpeg",
     heroImage: "/images/products/KENT%20Water%20Purifiers.jpeg",
@@ -1072,7 +1069,7 @@ export const services = [
       description: "Standard RO systems reject all minerals alongside contaminants, leaving drinking water highly acidic and depleted. Additionally, conventional RO systems waste up to 70% of inlet water during the filtration cycle."
     },
     solution: {
-      title: "KENT Mineral RO — Retained Minerals & Zero Wastage",
+      title: "KENT Mineral RO: Retained Minerals & Zero Wastage",
       description: "KENT's double purification process combines RO + UV + UF while keeping essential natural minerals intact using a TDS controller. Its Zero Water Wastage tech recycles reject water back to your overhead storage tank."
     },
     features: [
@@ -1102,7 +1099,7 @@ export const services = [
       { question: "What is KENT Mineral RO technology?", answer: "It is a patented purification system that uses a TDS Controller to retain essential natural minerals in the purified water, which are typically lost in standard RO purifiers." },
       { question: "How does the Zero Water Wastage system work?", answer: "Instead of draining the rejected water, it utilizes an internal pump to send the reject water back to your overhead tank for non-potable household uses." }
     ],
-    relatedServices: ["multibrand-purifier-servicing", "water-softener", "water-tank-cleaning"],
+    relatedServices: ["multibrand-purifier-servicing", "water-softener"],
     metaTitle: "Authorized KENT Water Purifier Dealer in Kerala | Samudhra",
     metaDescription: "Explore and buy genuine KENT Mineral RO Water Purifiers from Samudhra Water Solutions, the authorized dealer in Kerala. Zero water wastage, mineral retention.",
     keywords: "KENT water purifier Kerala, KENT Mineral RO, KENT dealer Trivandrum, home RO system, Samudhra water solutions"

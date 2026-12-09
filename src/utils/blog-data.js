@@ -17,7 +17,7 @@ export const blogPosts = [
     excerpt: "Reddish-brown stains on bathroom tiles, metallic taste, and yellow water are common signs of iron contamination in Kerala borewells. Discover how catalytic Manganese Greensand filters eliminate iron permanently.",
     content: `
       <p class="text-base text-slate-700 leading-relaxed mb-6">
-        High iron content in borewell water is one of the most frequent complaints among homeowners, apartment complexes, and businesses across <strong>Kerala</strong> — especially in districts like <strong>Trivandrum (Thiruvananthapuram)</strong>, Kollam, Alappuzha, and Kottayam. When raw groundwater comes into contact with air, dissolved ferrous iron oxidizes into insoluble ferric iron flocs, causing water to turn clear-yellow or reddish-brown.
+        High iron content in borewell water is one of the most frequent complaints among homeowners, apartment complexes, and businesses across <strong>Kerala</strong>, especially in districts like <strong>Trivandrum (Thiruvananthapuram)</strong>, Kollam, Alappuzha, and Kottayam. When raw groundwater comes into contact with air, dissolved ferrous iron oxidizes into insoluble ferric iron flocs, causing water to turn clear-yellow or reddish-brown.
       </p>
 
       <h2 class="text-xl sm:text-2xl font-bold text-[#024095] mt-8 mb-4">Common Symptoms of Iron Contamination in Well Water</h2>
@@ -31,8 +31,8 @@ export const blogPosts = [
       <div class="my-8 p-6 bg-[#eff6ff] rounded-2xl border border-[#07bee8]/30">
         <h3 class="text-lg font-bold text-[#024095] mb-2">Not Sure About Your Water's Iron Content?</h3>
         <p class="text-sm text-slate-700 mb-4">Before investing in a filter, get your water tested. Testing determines whether you have clear-water iron (ferrous), red-water iron (ferric), or iron bacteria.</p>
-        <a href="https://wa.me/919645830994?text=Hi%2C+I+want+to+book+a+FREE+water+testing+for+iron+in+my+well%2Fborewell+water." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#024095] text-white font-bold text-xs uppercase tracking-wider rounded-xl hover:bg-[#07bee8] transition-colors">
-          Book Free Water Quality Test
+        <a href="https://wa.me/919645830994?text=Hi%2C+I+want+to+book+water+testing+for+iron+in+my+well%2Fborewell+water." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#024095] text-white font-bold text-xs uppercase tracking-wider rounded-xl hover:bg-[#07bee8] transition-colors">
+          Book Water Quality Test
         </a>
       </div>
 
@@ -71,7 +71,7 @@ export const blogPosts = [
     excerpt: "White crusty scale on taps, reduced water pressure in showerheads, dry skin, and failed geyser elements are classic signs of hard water in Kerala homes.",
     content: `
       <p class="text-base text-slate-700 leading-relaxed mb-6">
-        Hard water is a widespread problem across <strong>Kerala</strong>, particularly in urban and coastal borewell sources in <strong>Trivandrum (Thiruvananthapuram)</strong>, Ernakulam, and Thrissur. Water hardness is caused by dissolved minerals — primarily calcium ($Ca^{2+}$) and magnesium ($Mg^{2+}$).
+        Hard water is a widespread problem across <strong>Kerala</strong>, particularly in urban and coastal borewell sources in <strong>Trivandrum (Thiruvananthapuram)</strong>, Ernakulam, and Thrissur. Water hardness is caused by dissolved minerals, primarily calcium ($Ca^{2+}$) and magnesium ($Mg^{2+}$).
       </p>
 
       <h2 class="text-xl sm:text-2xl font-bold text-[#024095] mt-8 mb-4">5 Signs You Have Hard Water in Your Home</h2>
@@ -118,7 +118,7 @@ export const blogPosts = [
     excerpt: "Choosing between Reverse Osmosis (RO), Ultraviolet (UV), and Ultrafiltration (UF) depends strictly on your source water TDS, hardness, and bacteriological profile.",
     content: `
       <p class="text-base text-slate-700 leading-relaxed mb-6">
-        Selecting the right drinking water purifier for your home, clinic, or commercial space in <strong>Kerala</strong> requires understanding your source water parameters — specifically Total Dissolved Solids (TDS), iron levels, and bacterial risk.
+        Selecting the right drinking water purifier for your home, clinic, or commercial space in <strong>Kerala</strong> requires understanding your source water parameters, specifically Total Dissolved Solids (TDS), iron levels, and bacterial risk.
       </p>
 
       <h2 class="text-xl sm:text-2xl font-bold text-[#024095] mt-8 mb-4">RO vs. UV vs. UF Quick Comparison</h2>
@@ -159,7 +159,7 @@ export const blogPosts = [
         <h3 class="text-lg font-bold text-[#024095] mb-2">Unsure Which Purifier Technology You Need?</h3>
         <p class="text-sm text-slate-700 mb-4">Let our water experts test your tap water TDS and recommend the exact purifier or custom system required for your location.</p>
         <a href="https://wa.me/919645830994?text=Hi%2C+I+want+to+test+my+water+TDS+and+select+the+right+purifier." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#024095] text-white font-bold text-xs uppercase tracking-wider rounded-xl hover:bg-[#07bee8] transition-colors">
-          Get Free Water Quality Advice
+          Get Water Quality Advice
         </a>
       </div>
     `
@@ -179,7 +179,7 @@ export const blogPosts = [
     excerpt: "Commercial Reverse Osmosis (RO) plants from 250 LPH to 100,000 LPH require structured pre-treatment and maintenance to maintain membrane recovery rates.",
     content: `
       <p class="text-base text-slate-700 leading-relaxed mb-6">
-        Commercial and industrial Reverse Osmosis (RO) plants supply purified water for critical applications across <strong>Kerala</strong> — including hospital dialysis units, hotel kitchens, pharmaceutical production, food processing, and residential apartment complexes.
+        Commercial and industrial Reverse Osmosis (RO) plants supply purified water for critical applications across <strong>Kerala</strong>, including hospital dialysis units, hotel kitchens, pharmaceutical production, food processing, and residential apartment complexes.
       </p>
 
       <h2 class="text-xl sm:text-2xl font-bold text-[#024095] mt-8 mb-4">Essential Maintenance for High-Capacity Commercial RO Systems</h2>
@@ -188,35 +188,6 @@ export const blogPosts = [
         <li><strong>Anti-Scalant Dosing Calibration:</strong> Maintain automated antiscalant dosing pumps to prevent calcium carbonate and sulphate precipitation on thin-film composite membranes.</li>
         <li><strong>Clean-In-Place (CIP) Chemical Flushing:</strong> Perform periodic acid and alkaline CIP chemical wash cycles whenever permeate output drops by 10-15%.</li>
         <li><strong>Pressure Differential Log Audit:</strong> Daily tracking of feed pressure, permeate pressure, and reject pressure to catch membrane bio-fouling early.</li>
-      </ol>
-    `
-  },
-  {
-    id: "water-tank-cleaning-importance",
-    slug: "water-tank-cleaning-importance",
-    title: "Overhead Water Tank Cleaning Services in Trivandrum: 6-Stage Sanitation",
-    metaTitle: "Water Tank Cleaning Service in Trivandrum | Samudhra",
-    metaDescription: "Professional 6-stage mechanized overhead water tank cleaning services in Trivandrum (Thiruvananthapuram). Remove sludge, algae & bacteria with UV disinfection.",
-    keywords: "water tank cleaning Trivandrum, overhead tank cleaning Trivandrum, water tank cleaning Kerala, professional water tank cleaning",
-    category: "Sanitation Services",
-    readTime: "5 min read",
-    date: "July 18, 2026",
-    author: "Sanitation Division",
-    image: "/images/products/Residential%20water%20treatment%20plant.jpeg",
-    excerpt: "Overhead and underground water storage tanks accumulate sediment, sludge, and algae over time, contaminating your purified water supply.",
-    content: `
-      <p class="text-base text-slate-700 leading-relaxed mb-6">
-        Even if your source water passes strict quality checks, storing it in an uncleaned overhead or underground tank leads to rapid contamination. Sludge, bio-film, algae, and insect larvae settle at the tank bottom, contaminating every tap in your facility.
-      </p>
-
-      <h2 class="text-xl sm:text-2xl font-bold text-[#024095] mt-8 mb-4">Our 6-Stage Mechanized Tank Cleaning Process in Trivandrum</h2>
-      <ol class="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
-        <li><strong>Dewatering:</strong> Pumping out remaining wastewater using high-capacity submersible pumps.</li>
-        <li><strong>Sludge Extraction:</strong> Vacuuming thick bottom sediment and sludge out of the tank chamber.</li>
-        <li><strong>High-Pressure Jet Scrubbing:</strong> Dislodging stubborn algae and scale deposits from walls and floor.</li>
-        <li><strong>Vacuum Cleaning:</strong> Final suction of all dislodged particles and dirty wash water.</li>
-        <li><strong>Anti-Bacterial Spraying:</strong> Applying food-grade, WHO-approved anti-bacterial disinfectant solution.</li>
-        <li><strong>UV Radiation Treatment:</strong> Exposing interior surfaces to UV sterilizers to kill remaining microbial pathogens.</li>
       </ol>
     `
   },
